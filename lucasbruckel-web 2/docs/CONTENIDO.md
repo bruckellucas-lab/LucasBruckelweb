@@ -39,5 +39,6 @@ Copiá `src/content/writing/es/plantilla.md`, cambiá título, descripción y fe
 | Principios de "Cómo trabajo" | Sobre mí | Redactados a partir de decisiones reales documentadas; revisar el tono |
 | Los ítems de "Ahora" | Home | Basados en la hoja de ruta de octubre; confirmar que sigan vigentes |
 | Si mostrar el nombre "Solución Comercial" | Caso de catálogos | Hoy no se muestra (la URL de la demo sí lo contiene) |
+| Foto principal | Inicio | Sin retrato hasta tener una foto buena (ver docs/FOTOS.md) |
 | CV descargable | Contacto | Desactivado hasta tener una versión aprobada |
 | Mail con dominio propio | Contacto | Hoy se usa el Gmail público de LinkedIn |

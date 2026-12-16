@@ -2,17 +2,18 @@
 
 ## Fotos en uso (diciembre 2026)
 
-Elegidas por Lucas. Van a color. Están en `src/assets/photos/`.
+Elegidas por Lucas. Van a color y enteras (sin recortes que bajen la calidad). Están en `src/assets/photos/`.
+
+El inicio no tiene retrato por ahora: Lucas prefiere esperar a tener una foto buena. Cuando la haya, guardarla en `src/assets/photos/` y poner el nombre en `photos.hero` de `src/config/site.ts`; vuelve a aparecer delante del nombre.
 
 | Archivo | Dónde se ve |
 |---|---|
-| `lucas-presentando.jpg` | Inicio (retrato principal), recortada a 4:5 |
-| `lucas-trabajando.jpg` | Sobre mí (inicio y página), recortada a 3:4 |
+| `lucas-trabajando.jpg` | Sobre mí (inicio y página) |
 | `iol-visita.jpg` | Recorrido, visita a IOL |
 | `galicia-presentacion.jpg` | Recorrido, Vinculación con el Futuro (Banco Galicia) |
 | `ort-egreso.jpg` | Recorrido, secundario en ORT |
 
-Para cambiar una foto: reemplazá el archivo con el mismo nombre, o guardá uno nuevo y actualizá `src/config/site.ts` (inicio y Sobre mí) o `photo.file` en `src/content/about.ts` (Recorrido). Si conseguís los originales de `lucas-presentando.jpg` en más resolución, reemplazala: la que hay es chica para pantallas retina.
+Para cambiar una foto: reemplazá el archivo con el mismo nombre, o guardá uno nuevo y actualizá `src/config/site.ts` (inicio y Sobre mí) o `photo.file` en `src/content/about.ts` (Recorrido). Las fotos actuales vienen comprimidas (WhatsApp); si aparecen los originales, conviene reemplazarlas.
 
 ## Google Fotos: qué se puede y qué no
 

@@ -1,5 +1,17 @@
 # Fotos
 
+## Fotos en uso (diciembre 2026)
+
+Elegidas de Google Fotos con el OK de Lucas. Están en `src/assets/photos/`.
+
+| Archivo | Dónde se ve | Origen |
+|---|---|---|
+| `retrato.jpg` | Home (retrato principal) | Retrato con traje, 28/10/2026, recortado a 4:5 |
+| `galicia-vinculacion.jpg` | Sobre mí (home y página) | Banco Galicia, Vinculación con el Futuro, 23/10/2026, recortado a 3:4 |
+| `iol-visita.jpg` | Sobre mí → Recorrido, visita a IOL | Foto grupal del 23/10/2026 a las 18:11, el mismo día del posteo de Lucas sobre IOL |
+
+Para cambiar una foto: reemplazá el archivo con el mismo nombre, o guardá uno nuevo y actualizá `src/config/site.ts` (retrato y Sobre mí) o `photo.file` en `src/content/about.ts` (Recorrido).
+
 ## Google Fotos: qué se puede y qué no
 
 Desde el 31 de marzo de 2025, Google limitó su API: una app externa ya no puede leer toda tu biblioteca, solo las fotos que vos elegís con el selector oficial (Picker API) o las que esa misma app subió. En esta sesión no hay un conector de Google Fotos disponible, así que no hay acceso a tu biblioteca, y no hace falta.

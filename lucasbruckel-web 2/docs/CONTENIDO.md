@@ -26,6 +26,7 @@ Copiá `src/content/writing/es/plantilla.md`, cambiá título, descripción y fe
 - **LISTO:** beta cerrada online, 350 pruebas (corridas el 21/11/2026), 12 funciones en Vercel, stack, decisiones y desafíos (README y docs del repo), próximos pasos (hoja de ruta del 14/10/2026) y métricas de matching (scripts reproducibles del repo).
 - **Catálogos web:** demo online con marca ficticia, panel del comerciante, multi-comercio y pruebas (README y docs del repo). Sin comercios publicados.
 - **UniRide:** problema, insight, producto, confianza y prototipo (pitch).
+- **Fotos:** retrato, Banco Galicia y visita a IOL (ver docs/FOTOS.md).
 - **Recorrido:** visita a IOL organizada por Lucas (publicación de IOL), Vinculación con el Futuro, visitas a Cocos, Bull Market e IEB, Hacoaj, formación de madrijim y ORT (LinkedIn, publicaciones y CV).
 
 ## Qué falta confirmar
@@ -34,7 +35,6 @@ Copiá `src/content/writing/es/plantilla.md`, cambiá título, descripción y fe
 |---|---|---|
 | Rol en UniRide y equipo | Caso de UniRide | Marcado "A confirmar" |
 | Link a la demo de UniRide | Caso de UniRide | Marcado "A confirmar" |
-| Fotos personales | Home y Sobre mí | Espacios marcados "Foto pendiente" |
 | Redacción del rol en LISTO | Caso de LISTO | Escrito a partir del repo y la hoja de ruta; revisar |
 | Principios de "Cómo trabajo" | Sobre mí | Redactados a partir de decisiones reales documentadas; revisar el tono |
 | Los ítems de "Ahora" | Home | Basados en la hoja de ruta de octubre; confirmar que sigan vigentes |

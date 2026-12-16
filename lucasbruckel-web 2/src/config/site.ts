@@ -27,10 +27,13 @@ export const site = {
   /**
    * Fotos personales. null = se muestra un espacio identificado como pendiente.
    * Cuando apruebes una foto: guardarla en src/assets/photos/ y poner el nombre del archivo.
+   * hero: null = el inicio se muestra sin retrato (solo el nombre), hasta tener una foto buena.
    */
   photos: {
-    hero: 'retrato.jpg' as string | null,
-    about: 'galicia-vinculacion.jpg' as string | null,
+    hero: null as string | null,
+    about: 'lucas-trabajando.jpg' as string | null,
+    /** Foto en la sección "Ahora" del inicio, debajo del título. null = sin foto. */
+    now: 'ort-egreso.jpg' as string | null,
   },
 } as const;
 

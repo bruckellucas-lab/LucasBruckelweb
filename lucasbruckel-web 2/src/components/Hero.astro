@@ -15,17 +15,19 @@ const { lang, projects } = Astro.props;
     <span class="row row-2"><span>Bruckel</span></span>
   </h1>
 
-  <figure class="portrait">
-    <PhotoSlot
-      lang={lang}
-      file={site.photos.hero}
-      alt="Lucas Bruckel"
-      pending={t(lang, 'hero.photo')}
-      ratio="4 / 5"
-      sizes="(max-width: 720px) 62vw, 24vw"
-      priority
-    />
-  </figure>
+  {site.photos.hero && (
+    <figure class="portrait">
+      <PhotoSlot
+        lang={lang}
+        file={site.photos.hero}
+        alt="Lucas Bruckel"
+        pending={t(lang, 'hero.photo')}
+        ratio="4 / 5"
+        sizes="(max-width: 720px) 62vw, 24vw"
+        priority
+      />
+    </figure>
+  )}
 
   <div class="foot">
     <p class="tagline t-lead">{t(lang, 'hero.tagline')}</p>

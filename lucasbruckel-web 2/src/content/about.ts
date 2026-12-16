@@ -53,6 +53,7 @@ export const timeline = [
     ],
     photo: {
       file: 'iol-visita.jpg',
+      ratio: '4 / 3',
       alt: {
         es: 'El grupo de ORT en las oficinas de IOL Inversiones, el día de la visita',
         en: 'The ORT group at the IOL Inversiones offices on the day of the visit',
@@ -69,6 +70,14 @@ export const timeline = [
       en: 'Five days inside the bank, with workshops on financial literacy, professional development, innovation, product and teamwork.',
     },
     links: [{ label: { es: 'Ver publicación', en: 'See post' }, url: 'https://www.linkedin.com/feed/update/urn:li:activity:7524116009570418688/' }],
+    photo: {
+      file: 'galicia-presentacion.jpg',
+      ratio: '3 / 4',
+      alt: {
+        es: 'Lucas presentando con su equipo en Banco Galicia, durante Vinculación con el Futuro',
+        en: 'Lucas presenting with his team at Banco Galicia, during Vinculación con el Futuro',
+      },
+    },
   },
   {
     date: { es: 'Julio a septiembre 2026', en: 'July to September 2026' },
@@ -83,6 +92,14 @@ export const timeline = [
       { label: { es: 'Bull Market', en: 'Bull Market' }, url: 'https://www.linkedin.com/feed/update/urn:li:activity:7498711121122574338/' },
       { label: { es: 'IEB', en: 'IEB' }, url: 'https://www.linkedin.com/feed/update/urn:li:activity:7511105100996595714/' },
     ],
+    photo: {
+      file: 'bull-market-visita.jpg',
+      ratio: '4 / 3',
+      alt: {
+        es: 'Lucas y compañeros de ORT en la visita a Bull Market',
+        en: 'Lucas and ORT classmates during the visit to Bull Market',
+      },
+    },
   },
   {
     date: { es: 'Enero 2026 a hoy', en: 'January 2026 to present' },
@@ -113,6 +130,14 @@ export const timeline = [
       en: 'Accounting, economics, management and marketing. I took part in ORT in Company, developing business ideas and proposals as a team.',
     },
     links: [],
+    photo: {
+      file: 'ort-egreso.jpg',
+      ratio: '3 / 4',
+      alt: {
+        es: 'Lucas y un compañero con sus carpetas de ORT a la salida del acto de egreso',
+        en: 'Lucas and a classmate holding their ORT folders after the graduation ceremony',
+      },
+    },
   },
 ] as const;
 

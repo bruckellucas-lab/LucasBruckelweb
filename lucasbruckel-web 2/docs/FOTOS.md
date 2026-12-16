@@ -2,15 +2,19 @@
 
 ## Fotos en uso (diciembre 2026)
 
-Elegidas de Google Fotos con el OK de Lucas. Están en `src/assets/photos/`.
+Elegidas por Lucas. Van a color y enteras (sin recortes que bajen la calidad). Están en `src/assets/photos/`.
 
-| Archivo | Dónde se ve | Origen |
-|---|---|---|
-| `retrato.jpg` | Home (retrato principal) | Retrato con traje, 28/10/2026, recortado a 4:5 |
-| `galicia-vinculacion.jpg` | Sobre mí (home y página) | Banco Galicia, Vinculación con el Futuro, 23/10/2026, recortado a 3:4 |
-| `iol-visita.jpg` | Sobre mí → Recorrido, visita a IOL | Foto grupal del 23/10/2026 a las 18:11, el mismo día del posteo de Lucas sobre IOL |
+El inicio no tiene retrato por ahora: Lucas prefiere esperar a tener una foto buena. Cuando la haya, guardarla en `src/assets/photos/` y poner el nombre en `photos.hero` de `src/config/site.ts`; vuelve a aparecer delante del nombre.
 
-Para cambiar una foto: reemplazá el archivo con el mismo nombre, o guardá uno nuevo y actualizá `src/config/site.ts` (retrato y Sobre mí) o `photo.file` en `src/content/about.ts` (Recorrido).
+| Archivo | Dónde se ve |
+|---|---|
+| `lucas-trabajando.jpg` | Sobre mí (en el inicio va justo después de la portada) y página Sobre mí |
+| `iol-visita.jpg` | Recorrido, visita a IOL |
+| `bull-market-visita.jpg` | Recorrido, visitas a Cocos, Bull Market e IEB |
+| `galicia-presentacion.jpg` | Recorrido, Vinculación con el Futuro (Banco Galicia) |
+| `ort-egreso.jpg` | Inicio (sección Ahora) y Recorrido, secundario en ORT |
+
+Para cambiar una foto: reemplazá el archivo con el mismo nombre, o guardá uno nuevo y actualizá `src/config/site.ts` (inicio y Sobre mí) o `photo.file` en `src/content/about.ts` (Recorrido). Las fotos actuales vienen comprimidas (WhatsApp); si aparecen los originales, conviene reemplazarlas.
 
 ## Google Fotos: qué se puede y qué no
 
@@ -34,5 +38,5 @@ Desde el 31 de marzo de 2025, Google limitó su API: una app externa ya no puede
 ## Reglas
 
 - No se publican fotos de otras personas sin su permiso, ni fotos privadas.
-- Tratamiento permitido: blanco y negro, contraste, recorte y encuadre. Nunca se modifican rasgos ni se generan retratos.
+- Tratamiento permitido: recorte y encuadre (las fotos van a color). Nunca se modifican rasgos ni se generan retratos.
 - Astro optimiza cada foto en el build (WebP, varios tamaños). Subí el original de mejor calidad.

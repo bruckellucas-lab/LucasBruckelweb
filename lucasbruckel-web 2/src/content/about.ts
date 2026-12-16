@@ -92,6 +92,14 @@ export const timeline = [
       { label: { es: 'Bull Market', en: 'Bull Market' }, url: 'https://www.linkedin.com/feed/update/urn:li:activity:7498711121122574338/' },
       { label: { es: 'IEB', en: 'IEB' }, url: 'https://www.linkedin.com/feed/update/urn:li:activity:7511105100996595714/' },
     ],
+    photo: {
+      file: 'bull-market-visita.jpg',
+      ratio: '4 / 3',
+      alt: {
+        es: 'Lucas y compañeros de ORT en la visita a Bull Market',
+        en: 'Lucas and ORT classmates during the visit to Bull Market',
+      },
+    },
   },
   {
     date: { es: 'Enero 2026 a hoy', en: 'January 2026 to present' },

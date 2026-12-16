@@ -32,6 +32,8 @@ export const site = {
   photos: {
     hero: null as string | null,
     about: 'lucas-trabajando.jpg' as string | null,
+    /** Foto en la sección "Ahora" del inicio, debajo del título. null = sin foto. */
+    now: 'ort-egreso.jpg' as string | null,
   },
 } as const;
 

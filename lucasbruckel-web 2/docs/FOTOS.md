@@ -8,10 +8,11 @@ El inicio no tiene retrato por ahora: Lucas prefiere esperar a tener una foto bu
 
 | Archivo | Dónde se ve |
 |---|---|
-| `lucas-trabajando.jpg` | Sobre mí (inicio y página) |
+| `lucas-trabajando.jpg` | Sobre mí (en el inicio va justo después de la portada) y página Sobre mí |
 | `iol-visita.jpg` | Recorrido, visita a IOL |
+| `bull-market-visita.jpg` | Recorrido, visitas a Cocos, Bull Market e IEB |
 | `galicia-presentacion.jpg` | Recorrido, Vinculación con el Futuro (Banco Galicia) |
-| `ort-egreso.jpg` | Recorrido, secundario en ORT |
+| `ort-egreso.jpg` | Inicio (sección Ahora) y Recorrido, secundario en ORT |
 
 Para cambiar una foto: reemplazá el archivo con el mismo nombre, o guardá uno nuevo y actualizá `src/config/site.ts` (inicio y Sobre mí) o `photo.file` en `src/content/about.ts` (Recorrido). Las fotos actuales vienen comprimidas (WhatsApp); si aparecen los originales, conviene reemplazarlas.
 

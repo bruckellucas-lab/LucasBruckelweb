@@ -18,6 +18,7 @@ const projects = (await getProjects()).filter((p) => p.data.featured);
 ---
 <Base lang={lang} altPath={path(otherLang(lang), 'home')}>
   <Hero lang={lang} projects={projects} />
+  <AboutTeaser lang={lang} />
 
   <section id="trabajo" aria-labelledby="work-title">
     <div class="work-head wrap" data-reveal>
@@ -28,7 +29,6 @@ const projects = (await getProjects()).filter((p) => p.data.featured);
   </section>
 
   <NowList lang={lang} />
-  <AboutTeaser lang={lang} />
   <Expertise lang={lang} />
   <WritingTeaser lang={lang} />
   <Contact lang={lang} />

@@ -51,6 +51,13 @@ export const timeline = [
       { label: { es: 'Publicación de IOL', en: 'IOL’s post' }, url: 'https://www.linkedin.com/feed/update/urn:li:activity:7520544823313899520/' },
       { label: { es: 'Mi publicación', en: 'My post' }, url: 'https://www.linkedin.com/feed/update/urn:li:activity:7519511574580015104/' },
     ],
+    photo: {
+      file: 'iol-visita.jpg',
+      alt: {
+        es: 'El grupo de ORT en las oficinas de IOL Inversiones, el día de la visita',
+        en: 'The ORT group at the IOL Inversiones offices on the day of the visit',
+      },
+    },
     highlight: true,
   },
   {

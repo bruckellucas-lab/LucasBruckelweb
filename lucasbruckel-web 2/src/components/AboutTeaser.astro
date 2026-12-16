@@ -12,7 +12,7 @@ const a = about[lang];
 <section class="about section wrap on-grey" aria-labelledby="about-title">
   <div class="grid">
     <figure class="photo" data-reveal="clip">
-      <PhotoSlot lang={lang} file={site.photos.about} alt="Lucas Bruckel" pending={t(lang, 'about.photo')} ratio="3 / 4" sizes="(max-width: 980px) 70vw, 30vw" />
+      <PhotoSlot lang={lang} file={site.photos.about} alt={t(lang, 'about.photoAlt')} pending={t(lang, 'about.photo')} ratio="3 / 4" sizes="(max-width: 980px) 70vw, 30vw" />
     </figure>
     <div class="text" data-reveal>
       <h2 id="about-title" class="t-caption muted">{t(lang, 'about.title')}</h2>

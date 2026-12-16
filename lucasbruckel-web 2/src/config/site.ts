@@ -29,8 +29,8 @@ export const site = {
    * Cuando apruebes una foto: guardarla en src/assets/photos/ y poner el nombre del archivo.
    */
   photos: {
-    hero: 'retrato.jpg' as string | null,
-    about: 'galicia-vinculacion.jpg' as string | null,
+    hero: 'lucas-presentando.jpg' as string | null,
+    about: 'lucas-trabajando.jpg' as string | null,
   },
 } as const;
 

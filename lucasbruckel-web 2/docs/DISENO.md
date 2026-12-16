@@ -1,6 +1,6 @@
 # Sistema de diseño
 
-Dirección: editorial, monocromática, tipografía monumental y fotografía en blanco y negro. Inspirado en el lenguaje de afiches editoriales (texto e imagen superpuestos, grillas asimétricas, contraste fuerte), sin copiar ninguna referencia.
+Dirección: editorial, monocromática, tipografía monumental y fotos personales a color sobre una interfaz en blanco y negro. Inspirado en el lenguaje de afiches editoriales (texto e imagen superpuestos, grillas asimétricas, contraste fuerte), sin copiar ninguna referencia.
 
 ## Color
 
@@ -43,7 +43,7 @@ Escala fluida con `clamp()` en `tokens.css`. Líneas de texto de 38 caracteres d
 
 ## Fotografía
 
-- Retratos: blanco y negro con un poco más de contraste (`.photo-bw`). Solo recorte y encuadre; nunca se modifican rasgos.
+- Fotos personales: a color, por pedido de Lucas (dic. 2026). Contrastan con la interfaz en blanco y negro. Solo recorte y encuadre; nunca se modifican rasgos.
 - Capturas de productos: en gris y recuperan el color al pasar el mouse o al enfocarlas.
 - Fotos pendientes: rayado diagonal con la etiqueta "Foto pendiente", imposible de confundir con contenido final.
 

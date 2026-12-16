@@ -2,15 +2,17 @@
 
 ## Fotos en uso (diciembre 2026)
 
-Elegidas de Google Fotos con el OK de Lucas. Están en `src/assets/photos/`.
+Elegidas por Lucas. Van a color. Están en `src/assets/photos/`.
 
-| Archivo | Dónde se ve | Origen |
-|---|---|---|
-| `retrato.jpg` | Home (retrato principal) | Retrato con traje, 28/10/2026, recortado a 4:5 |
-| `galicia-vinculacion.jpg` | Sobre mí (home y página) | Banco Galicia, Vinculación con el Futuro, 23/10/2026, recortado a 3:4 |
-| `iol-visita.jpg` | Sobre mí → Recorrido, visita a IOL | Foto grupal del 23/10/2026 a las 18:11, el mismo día del posteo de Lucas sobre IOL |
+| Archivo | Dónde se ve |
+|---|---|
+| `lucas-presentando.jpg` | Inicio (retrato principal), recortada a 4:5 |
+| `lucas-trabajando.jpg` | Sobre mí (inicio y página), recortada a 3:4 |
+| `iol-visita.jpg` | Recorrido, visita a IOL |
+| `galicia-presentacion.jpg` | Recorrido, Vinculación con el Futuro (Banco Galicia) |
+| `ort-egreso.jpg` | Recorrido, secundario en ORT |
 
-Para cambiar una foto: reemplazá el archivo con el mismo nombre, o guardá uno nuevo y actualizá `src/config/site.ts` (retrato y Sobre mí) o `photo.file` en `src/content/about.ts` (Recorrido).
+Para cambiar una foto: reemplazá el archivo con el mismo nombre, o guardá uno nuevo y actualizá `src/config/site.ts` (inicio y Sobre mí) o `photo.file` en `src/content/about.ts` (Recorrido). Si conseguís los originales de `lucas-presentando.jpg` en más resolución, reemplazala: la que hay es chica para pantallas retina.
 
 ## Google Fotos: qué se puede y qué no
 
@@ -34,5 +36,5 @@ Desde el 31 de marzo de 2025, Google limitó su API: una app externa ya no puede
 ## Reglas
 
 - No se publican fotos de otras personas sin su permiso, ni fotos privadas.
-- Tratamiento permitido: blanco y negro, contraste, recorte y encuadre. Nunca se modifican rasgos ni se generan retratos.
+- Tratamiento permitido: recorte y encuadre (las fotos van a color). Nunca se modifican rasgos ni se generan retratos.
 - Astro optimiza cada foto en el build (WebP, varios tamaños). Subí el original de mejor calidad.
